@@ -1,7 +1,7 @@
 FROM postgres:19.0-trixie
 
 ENV POSTGIS_MAJOR=3 \
-  POSTGIS_VERSION=3.7.0+dfsg-2.pgdg13+1 \
+  POSTGIS_VERSION=3.7.0+dfsg-3.pgdg13+1 \
   PGROUTING_MAJOR=4 \
   PGROUTING_VERSION=4.0.3-1.pgdg13+1
 
